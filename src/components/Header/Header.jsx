@@ -1,7 +1,7 @@
 import React from 'react';
 import './Header.css';
 
-export const Header = () => {
+export const Header = (props) => {
     return (
         <div className="head-container">
             <img
@@ -9,7 +9,7 @@ export const Header = () => {
                 alt="headerImage"
                 className="head-image"
             />
-            <h1 className="head-text">Name It!</h1>
+            <h1 className="head-text">{props.headerTitle}</h1>
         </div>
     );
 };
